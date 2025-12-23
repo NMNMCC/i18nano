@@ -1,0 +1,2 @@
+import { a as exact, c as weight, i as end, n as average, o as oneOf, r as begin, s as regexp, t as Match } from "../match-C1yvh0lv.mjs";
+export { Match, average, begin, end, exact, oneOf, regexp, weight };

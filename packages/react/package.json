@@ -1,0 +1,21 @@
+{
+    "name": "@i18nano/react",
+    "version": "2.0.0",
+    "type": "module",
+    "scripts": {
+        "build": "tsx ./build.ts"
+    },
+    "exports": {
+        ".": {
+            "import": "./dist/main.js",
+            "types": "./dist/main.d.ts"
+        }
+    },
+    "devDependencies": {
+        "@types/react": "^18.0.0"
+    },
+    "peerDependencies": {
+        "@i18nano/core": "workspace:*",
+        "react": ">=18.0.0"
+    }
+}

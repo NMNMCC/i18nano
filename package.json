@@ -1,4 +1,22 @@
 {
-  "name": "i18nano",
-  "packageManager": "yarn@4.12.0"
+	"name": "i18nano",
+	"type": "module",
+	"packageManager": "yarn@4.12.0",
+	"scripts": {
+		"build": "yarn workspaces foreach -A -v -p run build",
+		"changeset": "changeset",
+		"release": "changeset version --registry https://registry.npmjs.com && changeset publish --registry https://registry.npmjs.com",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"devDependencies": {
+		"@changesets/cli": "^2.29.8",
+		"prettier": "^3.7.4",
+		"tsdown": "^0.18.2",
+		"typescript": "^5.9.3",
+		"vitest": "^2.1.9"
+	},
+	"workspaces": [
+		"./packages/*"
+	]
 }
